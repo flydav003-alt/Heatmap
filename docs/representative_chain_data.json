@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-03 20:28:29",
-  "latest_price_date": "2026-12-03",
+  "updated_at": "2026-12-05 02:55:03",
+  "latest_price_date": "2026-12-04",
   "themes": {
     "ASIC": {
-      "avg_change_pct": 1.0799,
-      "volume_lots": 24709.37,
-      "avg_vol20": 5124.01,
+      "avg_change_pct": 2.8966,
+      "volume_lots": 16797.75,
+      "avg_vol20": 5206.28,
       "stocks": [
         {
           "code": "2454",
           "name": "聯發科",
-          "price": 3925.0,
-          "change_pct": -5.649038461538462,
-          "volume_lots": 13351.95,
-          "avg_vol20": 13492.3505,
+          "price": 3995.0,
+          "change_pct": 1.78343949044586,
+          "volume_lots": 8919.67,
+          "avg_vol20": 12984.74225,
           "p5_close": 3720.0,
           "p20_high": 4160.0,
           "history_5d": [
@@ -62,10 +62,10 @@
         {
           "code": "3443",
           "name": "創意",
-          "price": 6380.0,
-          "change_pct": 3.7398373983739837,
-          "volume_lots": 4816.6,
-          "avg_vol20": 2680.2806499999997,
+          "price": 6620.0,
+          "change_pct": 3.761755485893417,
+          "volume_lots": 2697.56,
+          "avg_vol20": 2654.22085,
           "p5_close": 6000.0,
           "p20_high": 8610.0,
           "history_5d": [
@@ -114,10 +114,10 @@
         {
           "code": "3035",
           "name": "智原",
-          "price": 174.5,
-          "change_pct": -3.8567493112947657,
-          "volume_lots": 5841.26,
-          "avg_vol20": 8552.57215,
+          "price": 183.0,
+          "change_pct": 4.871060171919771,
+          "volume_lots": 3510.11,
+          "avg_vol20": 9455.44925,
           "p5_close": 173.0,
           "p20_high": 196.0,
           "history_5d": [
@@ -166,10 +166,10 @@
         {
           "code": "5274",
           "name": "信驊",
-          "price": 11525.0,
-          "change_pct": 3.2243618450515004,
-          "volume_lots": 356.67,
-          "avg_vol20": 494.72490000000005,
+          "price": 12135.0,
+          "change_pct": 5.292841648590022,
+          "volume_lots": 1109.93,
+          "avg_vol20": 538.1889,
           "p5_close": 8730.0,
           "p20_high": 12555.0,
           "history_5d": [
@@ -218,10 +218,10 @@
         {
           "code": "6643",
           "name": "M31",
-          "price": 367.0,
-          "change_pct": 7.941176470588235,
-          "volume_lots": 342.9,
-          "avg_vol20": 400.11345,
+          "price": 362.5,
+          "change_pct": -1.226158038147139,
+          "volume_lots": 560.48,
+          "avg_vol20": 398.79940000000005,
           "p5_close": 347.0,
           "p20_high": 413.5,
           "history_5d": [
@@ -270,17 +270,17 @@
       ]
     },
     "CoWoS": {
-      "avg_change_pct": 2.7509,
-      "volume_lots": 7305.65,
-      "avg_vol20": 1240.21,
+      "avg_change_pct": -0.5791,
+      "volume_lots": 5538.47,
+      "avg_vol20": 1208.9,
       "stocks": [
         {
           "code": "1560",
           "name": "中砂",
-          "price": 726.0,
-          "change_pct": -4.473684210526316,
-          "volume_lots": 2660.3,
-          "avg_vol20": 2434.4361,
+          "price": 762.0,
+          "change_pct": 4.958677685950414,
+          "volume_lots": 2040.05,
+          "avg_vol20": 2331.2469,
           "p5_close": 581.0,
           "p20_high": 762.0,
           "history_5d": [
@@ -329,10 +329,10 @@
         {
           "code": "3583",
           "name": "辛耘",
-          "price": 454.0,
-          "change_pct": -0.8733624454148471,
-          "volume_lots": 2166.01,
-          "avg_vol20": 777.90675,
+          "price": 480.0,
+          "change_pct": 5.726872246696035,
+          "volume_lots": 1001.81,
+          "avg_vol20": 771.96335,
           "p5_close": 394.5,
           "p20_high": 505.0,
           "history_5d": [
@@ -381,10 +381,10 @@
         {
           "code": "6187",
           "name": "萬潤",
-          "price": 857.0,
-          "change_pct": 5.282555282555283,
-          "volume_lots": 2128.89,
-          "avg_vol20": 2521.7214,
+          "price": 810.0,
+          "change_pct": -5.484247374562427,
+          "volume_lots": 2131.57,
+          "avg_vol20": 2493.6786,
           "p5_close": 694.0,
           "p20_high": 1025.0,
           "history_5d": [
@@ -433,10 +433,10 @@
         {
           "code": "6640",
           "name": "均華",
-          "price": 797.0,
-          "change_pct": 7.7027027027027035,
-          "volume_lots": 133.42,
-          "avg_vol20": 176.22164999999998,
+          "price": 783.0,
+          "change_pct": -1.7565872020075282,
+          "volume_lots": 148.31,
+          "avg_vol20": 168.31725,
           "p5_close": 638.0,
           "p20_high": 840.0,
           "history_5d": [
@@ -485,10 +485,10 @@
         {
           "code": "3131",
           "name": "弘塑",
-          "price": 1735.0,
-          "change_pct": 6.116207951070336,
-          "volume_lots": 217.04,
-          "avg_vol20": 290.78605,
+          "price": 1625.0,
+          "change_pct": -6.340057636887608,
+          "volume_lots": 216.74,
+          "avg_vol20": 279.31135,
           "p5_close": 1460.0,
           "p20_high": 1765.0,
           "history_5d": [
@@ -537,17 +537,17 @@
       ]
     },
     "HBM": {
-      "avg_change_pct": -1.0326,
-      "volume_lots": 116274.12,
-      "avg_vol20": 22057.73,
+      "avg_change_pct": 1.82,
+      "volume_lots": 77462.12,
+      "avg_vol20": 21486.67,
       "stocks": [
         {
           "code": "2337",
           "name": "旺宏",
-          "price": 71.0,
-          "change_pct": -4.31266846361186,
-          "volume_lots": 53874.2,
-          "avg_vol20": 46208.8414,
+          "price": 74.3,
+          "change_pct": 4.647887323943662,
+          "volume_lots": 32623.91,
+          "avg_vol20": 44843.97965,
           "p5_close": 64.5999984741211,
           "p20_high": 83.30000305175781,
           "history_5d": [
@@ -596,10 +596,10 @@
         {
           "code": "2408",
           "name": "南亞科",
-          "price": 357.5,
-          "change_pct": -3.116531165311653,
-          "volume_lots": 53428.05,
-          "avg_vol20": 47623.3664,
+          "price": 369.0,
+          "change_pct": 3.2167832167832167,
+          "volume_lots": 36656.56,
+          "avg_vol20": 46678.86445,
           "p5_close": 293.5,
           "p20_high": 394.0,
           "history_5d": [
@@ -648,10 +648,10 @@
         {
           "code": "8299",
           "name": "群聯",
-          "price": 1835.0,
-          "change_pct": 3.672316384180791,
-          "volume_lots": 2308.09,
-          "avg_vol20": 4870.3786,
+          "price": 1760.0,
+          "change_pct": -4.087193460490464,
+          "volume_lots": 2333.57,
+          "avg_vol20": 4691.7477,
           "p5_close": 1455.0,
           "p20_high": 1835.0,
           "history_5d": [
@@ -700,10 +700,10 @@
         {
           "code": "3260",
           "name": "威剛",
-          "price": 282.0,
-          "change_pct": 3.1078610603290677,
-          "volume_lots": 3006.73,
-          "avg_vol20": 7646.4501,
+          "price": 276.5,
+          "change_pct": -1.950354609929078,
+          "volume_lots": 3399.81,
+          "avg_vol20": 7354.3407,
           "p5_close": 254.0,
           "p20_high": 305.0,
           "history_5d": [
@@ -752,10 +752,10 @@
         {
           "code": "6531",
           "name": "愛普*",
-          "price": 550.0,
-          "change_pct": -4.513888888888888,
-          "volume_lots": 3657.05,
-          "avg_vol20": 3939.61005,
+          "price": 590.0,
+          "change_pct": 7.2727272727272725,
+          "volume_lots": 2448.26,
+          "avg_vol20": 3864.4027,
           "p5_close": 536.0,
           "p20_high": 733.0,
           "history_5d": [
@@ -804,17 +804,17 @@
       ]
     },
     "PMIC": {
-      "avg_change_pct": -1.5161,
-      "volume_lots": 6014.52,
-      "avg_vol20": 1733.92,
+      "avg_change_pct": 2.5193,
+      "volume_lots": 5153.47,
+      "avg_vol20": 1691.02,
       "stocks": [
         {
           "code": "6415",
           "name": "矽力*-KY",
-          "price": 342.0,
-          "change_pct": -3.6619718309859155,
-          "volume_lots": 3523.75,
-          "avg_vol20": 4956.09405,
+          "price": 363.0,
+          "change_pct": 6.140350877192982,
+          "volume_lots": 3108.13,
+          "avg_vol20": 4840.2219000000005,
           "p5_close": 308.0,
           "p20_high": 467.5,
           "history_5d": [
@@ -863,10 +863,10 @@
         {
           "code": "8081",
           "name": "致新",
-          "price": 222.0,
-          "change_pct": -1.3333333333333335,
-          "volume_lots": 231.99,
-          "avg_vol20": 397.71305,
+          "price": 226.0,
+          "change_pct": 1.8018018018018018,
+          "volume_lots": 212.07,
+          "avg_vol20": 367.48465000000004,
           "p5_close": 212.5,
           "p20_high": 236.0,
           "history_5d": [
@@ -915,10 +915,10 @@
         {
           "code": "6138",
           "name": "茂達",
-          "price": 201.5,
-          "change_pct": 2.284263959390863,
-          "volume_lots": 295.41,
-          "avg_vol20": 444.4561,
+          "price": 199.0,
+          "change_pct": -1.240694789081886,
+          "volume_lots": 245.44,
+          "avg_vol20": 411.41755,
           "p5_close": 188.5,
           "p20_high": 220.0,
           "history_5d": [
@@ -967,10 +967,10 @@
         {
           "code": "3588",
           "name": "通嘉",
-          "price": 42.5,
-          "change_pct": -0.8168028004667445,
-          "volume_lots": 112.81,
-          "avg_vol20": 199.0242,
+          "price": 43.3,
+          "change_pct": 1.8823529411764708,
+          "volume_lots": 79.63,
+          "avg_vol20": 178.30065,
           "p5_close": 40.0,
           "p20_high": 45.0,
           "history_5d": [
@@ -1019,10 +1019,10 @@
         {
           "code": "2436",
           "name": "偉詮電",
-          "price": 47.35,
-          "change_pct": -4.052684903748734,
-          "volume_lots": 1850.56,
-          "avg_vol20": 2672.31925,
+          "price": 49.25,
+          "change_pct": 4.0126715945089755,
+          "volume_lots": 1508.2,
+          "avg_vol20": 2657.6686,
           "p5_close": 47.650001525878906,
           "p20_high": 55.0,
           "history_5d": [
@@ -1071,17 +1071,17 @@
       ]
     },
     "CPO": {
-      "avg_change_pct": 3.531,
-      "volume_lots": 21252.26,
-      "avg_vol20": 3414.93,
+      "avg_change_pct": -0.2988,
+      "volume_lots": 35392.69,
+      "avg_vol20": 3633.31,
       "stocks": [
         {
           "code": "4979",
           "name": "華星光",
-          "price": 334.0,
-          "change_pct": 9.868421052631579,
-          "volume_lots": 7250.2,
-          "avg_vol20": 6002.5133,
+          "price": 338.5,
+          "change_pct": 1.347305389221557,
+          "volume_lots": 21150.42,
+          "avg_vol20": 6809.7047,
           "p5_close": 295.5,
           "p20_high": 396.0,
           "history_5d": [
@@ -1130,10 +1130,10 @@
         {
           "code": "4908",
           "name": "前鼎",
-          "price": 151.0,
-          "change_pct": 5.964912280701754,
-          "volume_lots": 1079.89,
-          "avg_vol20": 1208.7757,
+          "price": 144.0,
+          "change_pct": -4.635761589403973,
+          "volume_lots": 1265.98,
+          "avg_vol20": 1204.1868,
           "p5_close": 139.0,
           "p20_high": 175.5,
           "history_5d": [
@@ -1182,10 +1182,10 @@
         {
           "code": "3163",
           "name": "波若威",
-          "price": 441.0,
-          "change_pct": 9.975062344139651,
-          "volume_lots": 5506.96,
-          "avg_vol20": 3497.253,
+          "price": 415.5,
+          "change_pct": -5.782312925170068,
+          "volume_lots": 6462.11,
+          "avg_vol20": 3689.20865,
           "p5_close": 380.0,
           "p20_high": 506.0,
           "history_5d": [
@@ -1234,10 +1234,10 @@
         {
           "code": "3450",
           "name": "聯鈞",
-          "price": 305.0,
-          "change_pct": -4.984423676012461,
-          "volume_lots": 6502.98,
-          "avg_vol20": 5002.4735,
+          "price": 327.0,
+          "change_pct": 7.213114754098362,
+          "volume_lots": 5916.54,
+          "avg_vol20": 5161.23825,
           "p5_close": 285.5,
           "p20_high": 372.0,
           "history_5d": [
@@ -1286,10 +1286,10 @@
         {
           "code": "3596",
           "name": "智易",
-          "price": 137.5,
-          "change_pct": -3.169014084507042,
-          "volume_lots": 912.23,
-          "avg_vol20": 1363.6261000000002,
+          "price": 138.0,
+          "change_pct": 0.36363636363636365,
+          "volume_lots": 597.63,
+          "avg_vol20": 1302.22725,
           "p5_close": 134.0,
           "p20_high": 142.0,
           "history_5d": [
@@ -1338,17 +1338,17 @@
       ]
     },
     "光學影像": {
-      "avg_change_pct": -4.0723,
-      "volume_lots": 16685.06,
-      "avg_vol20": 3277.06,
+      "avg_change_pct": 3.7435,
+      "volume_lots": 10837.81,
+      "avg_vol20": 3140.21,
       "stocks": [
         {
           "code": "3008",
           "name": "大立光",
-          "price": 4405.0,
-          "change_pct": -7.360672975814932,
-          "volume_lots": 2170.21,
-          "avg_vol20": 2355.6339500000004,
+          "price": 4650.0,
+          "change_pct": 5.561861520998865,
+          "volume_lots": 1242.18,
+          "avg_vol20": 2232.3766499999997,
           "p5_close": 3980.0,
           "p20_high": 5325.0,
           "history_5d": [
@@ -1397,10 +1397,10 @@
         {
           "code": "3406",
           "name": "玉晶光",
-          "price": 796.0,
-          "change_pct": -6.900584795321637,
-          "volume_lots": 6535.68,
-          "avg_vol20": 6447.7632,
+          "price": 822.0,
+          "change_pct": 3.2663316582914574,
+          "volume_lots": 5660.91,
+          "avg_vol20": 6489.3856,
           "p5_close": 720.0,
           "p20_high": 995.0,
           "history_5d": [
@@ -1449,10 +1449,10 @@
         {
           "code": "3019",
           "name": "亞光",
-          "price": 122.0,
-          "change_pct": -2.4,
-          "volume_lots": 6500.29,
-          "avg_vol20": 5654.254599999999,
+          "price": 124.0,
+          "change_pct": 1.639344262295082,
+          "volume_lots": 2684.06,
+          "avg_vol20": 5134.07475,
           "p5_close": 114.0,
           "p20_high": 138.0,
           "history_5d": [
@@ -1501,10 +1501,10 @@
         {
           "code": "3504",
           "name": "揚明光",
-          "price": 48.15,
-          "change_pct": -0.6191950464396285,
-          "volume_lots": 787.23,
-          "avg_vol20": 901.899,
+          "price": 49.2,
+          "change_pct": 2.1806853582554515,
+          "volume_lots": 618.54,
+          "avg_vol20": 869.4558000000001,
           "p5_close": 44.599998474121094,
           "p20_high": 58.70000076293945,
           "history_5d": [
@@ -1553,10 +1553,10 @@
         {
           "code": "6789",
           "name": "采鈺",
-          "price": 346.0,
-          "change_pct": -3.081232492997199,
-          "volume_lots": 691.65,
-          "avg_vol20": 1025.7586,
+          "price": 367.0,
+          "change_pct": 6.069364161849711,
+          "volume_lots": 632.12,
+          "avg_vol20": 975.7723000000001,
           "p5_close": 322.0,
           "p20_high": 400.5,
           "history_5d": [
@@ -1605,17 +1605,17 @@
       ]
     },
     "BBU": {
-      "avg_change_pct": -0.8816,
-      "volume_lots": 17730.87,
-      "avg_vol20": 5606.71,
+      "avg_change_pct": 6.0663,
+      "volume_lots": 24613.47,
+      "avg_vol20": 5568.76,
       "stocks": [
         {
           "code": "2308",
           "name": "台達電",
-          "price": 1125.0,
-          "change_pct": -3.4334763948497855,
-          "volume_lots": 16479.09,
-          "avg_vol20": 20029.43305,
+          "price": 1235.0,
+          "change_pct": 9.777777777777779,
+          "volume_lots": 21169.78,
+          "avg_vol20": 19682.887850000003,
           "p5_close": 1000.0,
           "p20_high": 1295.0,
           "history_5d": [
@@ -1664,10 +1664,10 @@
         {
           "code": "6409",
           "name": "旭隼",
-          "price": 727.0,
-          "change_pct": -1.6238159675236805,
-          "volume_lots": 192.99,
-          "avg_vol20": 253.22105,
+          "price": 763.0,
+          "change_pct": 4.951856946354883,
+          "volume_lots": 326.92,
+          "avg_vol20": 246.63045000000002,
           "p5_close": 740.0,
           "p20_high": 829.0,
           "history_5d": [
@@ -1716,10 +1716,10 @@
         {
           "code": "6412",
           "name": "群電",
-          "price": 50.6,
-          "change_pct": -0.5893909626719057,
-          "volume_lots": 661.25,
-          "avg_vol20": 948.3075,
+          "price": 55.6,
+          "change_pct": 9.881422924901186,
+          "volume_lots": 2588.28,
+          "avg_vol20": 1168.45465,
           "p5_close": 52.0,
           "p20_high": 56.099998474121094,
           "history_5d": [
@@ -1768,10 +1768,10 @@
         {
           "code": "6121",
           "name": "新普",
-          "price": 289.0,
-          "change_pct": 2.1201413427561837,
-          "volume_lots": 397.54,
-          "avg_vol20": 1195.87545,
+          "price": 288.0,
+          "change_pct": -0.34602076124567477,
+          "volume_lots": 528.5,
+          "avg_vol20": 1177.0695,
           "p5_close": 279.0,
           "p20_high": 349.0,
           "history_5d": [
@@ -1820,17 +1820,17 @@
       ]
     },
     "伺服器": {
-      "avg_change_pct": -2.0135,
-      "volume_lots": 90863.21,
-      "avg_vol20": 25065.15,
+      "avg_change_pct": 2.4981,
+      "volume_lots": 67019.51,
+      "avg_vol20": 23648.14,
       "stocks": [
         {
           "code": "2317",
           "name": "鴻海",
-          "price": 224.0,
-          "change_pct": -1.1037527593818985,
-          "volume_lots": 32583.22,
-          "avg_vol20": 49250.838299999996,
+          "price": 228.0,
+          "change_pct": 1.7857142857142856,
+          "volume_lots": 25685.57,
+          "avg_vol20": 46025.86295,
           "p5_close": 220.5,
           "p20_high": 242.0,
           "history_5d": [
@@ -1879,10 +1879,10 @@
         {
           "code": "2382",
           "name": "廣達",
-          "price": 273.5,
-          "change_pct": -1.0849909584086799,
-          "volume_lots": 9686.16,
-          "avg_vol20": 17143.6325,
+          "price": 278.0,
+          "change_pct": 1.6453382084095063,
+          "volume_lots": 6642.43,
+          "avg_vol20": 15662.708050000001,
           "p5_close": 262.5,
           "p20_high": 298.5,
           "history_5d": [
@@ -1931,10 +1931,10 @@
         {
           "code": "3231",
           "name": "緯創",
-          "price": 165.0,
-          "change_pct": -1.1976047904191618,
-          "volume_lots": 23021.65,
-          "avg_vol20": 30014.446949999998,
+          "price": 167.0,
+          "change_pct": 1.2121212121212122,
+          "volume_lots": 20368.5,
+          "avg_vol20": 28439.43955,
           "p5_close": 156.0,
           "p20_high": 174.5,
           "history_5d": [
@@ -1983,10 +1983,10 @@
         {
           "code": "6669",
           "name": "緯穎",
-          "price": 1555.0,
-          "change_pct": -6.325301204819277,
-          "volume_lots": 5781.25,
-          "avg_vol20": 4459.28,
+          "price": 1640.0,
+          "change_pct": 5.466237942122187,
+          "volume_lots": 2994.49,
+          "avg_vol20": 4327.512,
           "p5_close": 1410.0,
           "p20_high": 1735.0,
           "history_5d": [
@@ -2035,10 +2035,10 @@
         {
           "code": "2356",
           "name": "英業達",
-          "price": 42.0,
-          "change_pct": -0.3558718861209964,
-          "volume_lots": 19790.93,
-          "avg_vol20": 24457.543100000003,
+          "price": 43.0,
+          "change_pct": 2.380952380952381,
+          "volume_lots": 11328.53,
+          "avg_vol20": 23785.1632,
           "p5_close": 40.54999923706055,
           "p20_high": 55.599998474121094,
           "history_5d": [
@@ -2087,17 +2087,17 @@
       ]
     },
     "散熱": {
-      "avg_change_pct": 0.6016,
-      "volume_lots": 15185.61,
-      "avg_vol20": 3156.45,
+      "avg_change_pct": 2.1485,
+      "volume_lots": 9039.78,
+      "avg_vol20": 3141.07,
       "stocks": [
         {
           "code": "3017",
           "name": "奇鋐",
-          "price": 2830.0,
-          "change_pct": -2.413793103448276,
-          "volume_lots": 3828.7,
-          "avg_vol20": 3898.7055,
+          "price": 3045.0,
+          "change_pct": 7.597173144876325,
+          "volume_lots": 3464.23,
+          "avg_vol20": 3935.0953999999997,
           "p5_close": 2445.0,
           "p20_high": 3045.0,
           "history_5d": [
@@ -2146,10 +2146,10 @@
         {
           "code": "3324",
           "name": "雙鴻",
-          "price": 983.0,
-          "change_pct": 9.955257270693513,
-          "volume_lots": 8182.11,
-          "avg_vol20": 4998.16555,
+          "price": 920.0,
+          "change_pct": -6.408952187182096,
+          "volume_lots": 4505.34,
+          "avg_vol20": 5072.897099999999,
           "p5_close": 882.0,
           "p20_high": 1300.0,
           "history_5d": [
@@ -2198,10 +2198,10 @@
         {
           "code": "2421",
           "name": "建準",
-          "price": 127.0,
-          "change_pct": -2.307692307692308,
-          "volume_lots": 1191.21,
-          "avg_vol20": 1503.5806,
+          "price": 130.0,
+          "change_pct": 2.3622047244094486,
+          "volume_lots": 763.3,
+          "avg_vol20": 1382.79275,
           "p5_close": 121.5,
           "p20_high": 137.5,
           "history_5d": [
@@ -2250,10 +2250,10 @@
         {
           "code": "3653",
           "name": "健策",
-          "price": 5155.0,
-          "change_pct": -2.827521206409048,
-          "volume_lots": 1983.59,
-          "avg_vol20": 2225.3465,
+          "price": 5415.0,
+          "change_pct": 5.04364694471387,
+          "volume_lots": 306.91,
+          "avg_vol20": 2173.4796499999998,
           "p5_close": 4115.0,
           "p20_high": 6225.0,
           "history_5d": [
@@ -2302,17 +2302,17 @@
       ]
     },
     "載板PCB": {
-      "avg_change_pct": -1.294,
-      "volume_lots": 122434.29,
-      "avg_vol20": 15699.72,
+      "avg_change_pct": 5.2391,
+      "volume_lots": 99286.69,
+      "avg_vol20": 15909.42,
       "stocks": [
         {
           "code": "3037",
           "name": "欣興",
-          "price": 759.0,
-          "change_pct": -2.8169014084507045,
-          "volume_lots": 55678.12,
-          "avg_vol20": 30865.045550000003,
+          "price": 826.0,
+          "change_pct": 8.827404479578393,
+          "volume_lots": 40099.52,
+          "avg_vol20": 30932.223149999998,
           "p5_close": 596.0,
           "p20_high": 864.0,
           "history_5d": [
@@ -2361,10 +2361,10 @@
         {
           "code": "8046",
           "name": "南電",
-          "price": 733.0,
-          "change_pct": -7.449494949494949,
-          "volume_lots": 25613.49,
-          "avg_vol20": 14968.7241,
+          "price": 787.0,
+          "change_pct": 7.3669849931787175,
+          "volume_lots": 16688.57,
+          "avg_vol20": 15095.15315,
           "p5_close": 698.0,
           "p20_high": 1080.0,
           "history_5d": [
@@ -2413,10 +2413,10 @@
         {
           "code": "2383",
           "name": "台光電",
-          "price": 4180.0,
-          "change_pct": 0.7228915662650602,
-          "volume_lots": 6971.13,
-          "avg_vol20": 5284.8048,
+          "price": 4595.0,
+          "change_pct": 9.92822966507177,
+          "volume_lots": 5812.93,
+          "avg_vol20": 5305.03885,
           "p5_close": 3120.0,
           "p20_high": 4595.0,
           "history_5d": [
@@ -2465,10 +2465,10 @@
         {
           "code": "2368",
           "name": "金像電",
-          "price": 921.0,
-          "change_pct": -6.875631951466127,
-          "volume_lots": 13424.27,
-          "avg_vol20": 11563.63435,
+          "price": 958.0,
+          "change_pct": 4.017372421281216,
+          "volume_lots": 12894.32,
+          "avg_vol20": 11749.465900000001,
           "p5_close": 790.0,
           "p20_high": 1050.0,
           "history_5d": [
@@ -2517,10 +2517,10 @@
         {
           "code": "6274",
           "name": "台燿",
-          "price": 862.0,
-          "change_pct": 9.948979591836734,
-          "volume_lots": 20747.28,
-          "avg_vol20": 15816.394,
+          "price": 828.0,
+          "change_pct": -3.944315545243619,
+          "volume_lots": 23791.35,
+          "avg_vol20": 16465.209300000002,
           "p5_close": 692.0,
           "p20_high": 1060.0,
           "history_5d": [
@@ -2569,17 +2569,17 @@
       ]
     },
     "低軌衛星": {
-      "avg_change_pct": 2.1587,
-      "volume_lots": 56510.89,
-      "avg_vol20": 2473.75,
+      "avg_change_pct": -1.731,
+      "volume_lots": 30340.84,
+      "avg_vol20": 2498.78,
       "stocks": [
         {
           "code": "3491",
           "name": "昇達科",
-          "price": 1795.0,
-          "change_pct": 9.785932721712538,
-          "volume_lots": 4207.09,
-          "avg_vol20": 2522.5952,
+          "price": 1620.0,
+          "change_pct": -9.749303621169917,
+          "volume_lots": 3223.57,
+          "avg_vol20": 2614.4693500000003,
           "p5_close": 1360.0,
           "p20_high": 1795.0,
           "history_5d": [
@@ -2628,10 +2628,10 @@
         {
           "code": "7717",
           "name": "萊德光電-KY",
-          "price": 700.0,
-          "change_pct": 1.744186046511628,
-          "volume_lots": 4339.69,
-          "avg_vol20": 1109.6565,
+          "price": 665.0,
+          "change_pct": -5.0,
+          "volume_lots": 618.9,
+          "avg_vol20": 1120.4366,
           "p5_close": 513.0,
           "p20_high": 700.0,
           "history_5d": [
@@ -2680,10 +2680,10 @@
         {
           "code": "2485",
           "name": "兆赫",
-          "price": 36.25,
-          "change_pct": 4.017216642754662,
-          "volume_lots": 45017.57,
-          "avg_vol20": 7296.72225,
+          "price": 37.15,
+          "change_pct": 2.4827586206896552,
+          "volume_lots": 24207.58,
+          "avg_vol20": 7238.90495,
           "p5_close": 26.549999237060547,
           "p20_high": 37.150001525878906,
           "history_5d": [
@@ -2732,10 +2732,10 @@
         {
           "code": "3138",
           "name": "耀登",
-          "price": 80.3,
-          "change_pct": -2.9020556227327687,
-          "volume_lots": 1015.64,
-          "avg_vol20": 689.017,
+          "price": 83.2,
+          "change_pct": 3.61145703611457,
+          "volume_lots": 623.86,
+          "avg_vol20": 685.264,
           "p5_close": 72.30000305175781,
           "p20_high": 84.5,
           "history_5d": [
@@ -2785,9 +2785,9 @@
           "code": "2314",
           "name": "台揚",
           "price": 1.59,
-          "change_pct": -1.8518518518518516,
-          "volume_lots": 1930.9,
-          "avg_vol20": 750.75075,
+          "change_pct": 0.0,
+          "volume_lots": 1666.93,
+          "avg_vol20": 834.8228,
           "p5_close": 3.559999942779541,
           "p20_high": 7.760000228881836,
           "history_5d": [
