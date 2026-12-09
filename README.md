@@ -79,3 +79,19 @@ git push
 | 頁面只顯示上半部被截斷 | height 計算有誤 | `estimate_page_height()` 已動態計算，若還有問題請回報 |
 | OTC 月報抓取失敗 | URL 自動偵測失敗 | `_find_otc_revenue_url()` 最多往前查 2 個月，通常自動解決 |
 | 非交易時間即時報價為空 | TWSE MIS API 盤後無資料 | 正常，會顯示靜態快照並附上警告 |
+
+---
+
+## 更新股票清單（stocks.xlsx）
+
+股票清單與分類**寫死在 `docs/build_semiconductor_ai_chain.py` 的 `MANUAL_GROUPS`**，
+`stocks.xlsx` 與 `分類結果.xlsx` 只是對照用，程式不會讀取。
+
+更新流程：
+
+1. 用新的 `docs/build_semiconductor_ai_chain.py` 覆蓋 repo 內舊檔
+2. 用新的 `streamlit_app.py` 覆蓋舊檔（新增「其他」群組對應）
+3. 本機執行 `python docs/build_semiconductor_ai_chain.py`，重新產生 `docs/index.html` 與 `docs/representative_chain_data.json`
+4. `git add` 這四個檔案 → commit → push（Streamlit Cloud 與 GitHub Pages 會自動更新）
+
+之後想調整某檔的分類，只要在 `MANUAL_GROUPS` 把代號從「其他」搬到對應群組即可。
